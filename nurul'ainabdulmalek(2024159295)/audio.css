@@ -1,0 +1,77 @@
+.player-container {
+    margin: 10px auto 10px auto;
+    text-align: center;
+    max-width: 260px;
+}
+
+.song-info {
+    margin-bottom: 6px;
+}
+.song-title {
+    font-weight: bold;
+    font-size: 12px;
+    color: #042552;
+    text-shadow: 0 0 6px #F5EE38;
+}
+
+.artist-name {
+    font-size: 10px;
+    color: #042552;
+    opacity: 0.7;
+}
+
+/* Player Box */
+.audio-player {
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(248,244,118,0.06);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 20px #F8F476;
+}
+
+/* Buttons */
+.play-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    font-size: 22px;
+    color: #F8F476;
+    background: rgba(0,0,0,0.5);
+    box-shadow: 0 0 12px #00E5FF;
+    cursor: pointer;
+}
+.play-btn:hover {
+    transform: scale(1.15);
+}
+
+/* Prev / Next */
+.control-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 8px;
+    border: none;
+    color: #00E5FF;
+    background: rgba(0,0,0,0.4);
+    cursor: pointer;
+    box-shadow: 0 0 8px #00E5FF;
+    margin: 0 4px;
+}
+
+/* Seek */
+#seek-bar {
+    width: 100%;
+    margin-top: 6px;
+    accent-color: #00E5FF;
+}
+
+/* Time Display */
+.time-display {
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* Glow on hover */
+.futuristic-player:hover {
+    box-shadow: 0 0 35px #F8F476;
+}

@@ -1,0 +1,95 @@
+/* NAVIGATION */
+.top-nav {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-home {
+    font-weight: bold;
+    padding: 8px 15px;
+    margin: 0 10px;
+}
+
+.nav-link {
+    color: #042552;
+    text-decoration: none;
+    padding: 8px 12px;
+    white-space: nowrap;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+body {
+font-family: 'roboto mono', monospace;
+margin: 0;
+padding: 40px 20px;
+}
+
+/* GRID LAYOUT */
+.thoughts-grid {
+max-width: 900px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+gap: 20px;
+}
+
+
+/* STICKY NOTE */
+.thought {
+padding: 20px;
+border-radius: 10px;
+font-size: 16px;
+color: #042552;
+line-height: 1.5;
+box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.thought:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* COLOURS */
+.note-one {
+background-color: rgba(250,246,189,0.8);
+    box-shadow:
+        inset 0 0 5px #F0FFFF,
+        0 0 5px #F0FFFF;
+}
+
+.note-two {
+background-color: rgba(186,219,252,0.8);
+    box-shadow:
+        inset 0 0 5px #F0FFFF,
+        0 0 5px #F0FFFF;
+}
+
+.note-three {
+background-color: rgba(225,234,205,0.8);
+    box-shadow:
+        inset 0 0 5px #F0FFFF,
+        0 0 5px #F0FFFF;
+}
+
+/* FOOTER */
+#disclaimer-area {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 12px;
+}

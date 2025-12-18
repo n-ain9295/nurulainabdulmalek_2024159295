@@ -1,0 +1,117 @@
+/* NAVIGATION */
+.top-nav {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-home {
+    font-weight: bold;
+    padding: 8px 15px;
+    margin: 0 10px;
+}
+
+.nav-link {
+    color: #042552;
+    text-decoration: none;
+    padding: 8px 12px;
+    white-space: nowrap;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.slideshow-container {
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+    text-align: center;
+}
+
+/* SLIDE WRAPPER */
+.slide {
+    display: none;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* IMAGE FRAME */
+.slide-frame {
+    aspect-ratio: 5 / 7;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+.slide-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* PORTRAIT - default (crop) */
+.slide img {
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* DESCRIPTION */
+.description {
+    margin-top: 10px;
+    font-family: 'roboto mono', monospace;
+    font-size: 12px;
+    color: #042552;
+}
+
+/* NAV BUTTONS */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    border-radius: 50px;
+    color: #042552;
+    background-color: transparent;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    transition: 0.3s ease;
+    user-select: none;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(240, 255, 255, 0.8);
+}
+
+/* FOOTER */
+#disclaimer-area {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 12px;
+}

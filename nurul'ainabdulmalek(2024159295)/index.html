@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Website ✒️</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="flower.png">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menus.css">
+    <link rel="stylesheet" href="audio.css">
+</head>
+
+<body>
+
+    <!-- PAGE TITLE -->
+    <h1>E N C O D E D : M E M O R I E S</h1>
+    <h2>✦ E-RESUME OF NURUL 'AIN BINTI ABDUL MALEK ✦</h2>
+
+    <br>
+
+    <!-- GRID NAVIGATION -->
+    <div id="grid-navigation">
+        <div class="nav-box"><a href="bio.html" class="nav-link" data-target="bio">bio.exe</a></div>
+        <div class="nav-box"><a href="education.html" class="nav-link" data-target="education">education.exe</a></div>
+        <div class="nav-box"><a href="fampals.html" class="nav-link" data-target="fampals">fam&pals.exe</a></div>
+        <div class="nav-box"><a href="favsvibes.html" class="nav-link" data-target="favsvibes">favs&vibes.exe</a></div>
+        <div class="nav-box"><a href="levelup.html" class="nav-link" data-target="levelup">levelup.exe</a></div>
+        <div class="nav-box"><a href="snapshots.html" class="nav-link" data-target="snapshots">snapshots.exe</a></div>
+        <div class="nav-box"><a href="mindstream.html" class="nav-link" data-target="mindstream">mindstream.exe</a></div>
+        <div class="nav-box"><a href="connect.html" class="nav-link" data-target="connect">connect.exe</a></div>
+    </div>
+
+    <br><br>
+
+    <!-- AUDIO PLAYER -->
+    <div class="player-container small-player">
+        <div class="song-info">
+            <div class="song-title">JUST MY IMAGINATION</div>
+            <div class="artist-name">THE CRANBERRIES</div>
+        </div>
+
+        <div class="audio-player">
+            <button id="prev-btn" class="control-btn">⟨⟨</button>
+            <button id="play-btn" class="play-btn">►</button>
+            <button id="next-btn" class="control-btn">⟩⟩</button>
+
+            <div class="time-display">
+                <span id="current">00:00</span> /
+                <span id="duration">00:00</span>
+            </div>
+
+            <input type="range" id="seek-bar" value="0">
+
+            <audio id="audio" src="justmyimagination.mp3"></audio>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="audio.js"></script>
+
+    <!-- FOOTER -->
+    <footer id="disclaimer-area">
+        <p>© 2025 Nurul 'Ain Binti Abdul Malek | 2024159295 | KCDIM1444A | All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
